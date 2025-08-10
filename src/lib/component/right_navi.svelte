@@ -10,9 +10,9 @@
         </form>
          <div class="list">
             {#each  left_navi as navi}
-                <div>
+                <div class="navi-item">
                     <p>{navi.name}</p>
-                    <p>{navi.view}</p>
+                    <p style="color: grey;">{navi.view}</p>
                 </div>
             {/each}
         </div>
@@ -40,10 +40,27 @@
     }
     .container{
         width: 18%;
+        border: 1px solid grey;
         
     }
     .inner-navi{
+        margin: 30px;
         display: flex;
         flex-direction: column;
+    }
+    .list {
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+    }
+    .navi-item {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 10px;
+        border-bottom: 1px solid grey;
+    }
+    p{
+        margin: 0;
     }
 </style>
