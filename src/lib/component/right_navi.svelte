@@ -39,7 +39,7 @@
         border: none;
     }
     .container{
-        width: 18%;
+        width: 100%;
         border: 1px solid grey;
         
     }

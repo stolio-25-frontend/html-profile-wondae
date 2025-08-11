@@ -28,6 +28,7 @@
         height: 84px;
     }
     .inner-navi {
+        width: 100%;
         display: flex;
         margin-left: 40px;
         margin-right: 40px;
